@@ -1,0 +1,33 @@
+.encabezado{
+    background-color: blueviolet;
+    text-align: center;
+}
+
+/* Cambio de color de fondo y alineación de texto para el tamaño MD*/
+/* @media (min-width:768px) and (max-width:991.99px){
+
+    .encabezado{
+        background-color:coral;
+        text-align: right;
+    }
+} */
+
+/*Cambia de color de fondo y alineación de texto en todos los tamaños excepto el MD*/
+/*@media (max-width:768px) or (min-width:991.99px){
+
+    .encabezado{
+        background-color:coral;
+        text-align: right;
+    }
+}*/
+
+@media  (min-width:768px) and (max-width:991.99px),
+        (min-width:1200px) and (max-width:1399.99px)
+
+{
+
+    .encabezado{
+        background-color:coral;
+        text-align: right;
+    }
+}

@@ -1,0 +1,33 @@
+.panel {
+    background-color:blueviolet;
+    text-align:center;
+}
+
+/* Cambia solamente en el tamaño md  */
+/*
+@media (min-width:768px) and (max-width:991.99px){
+    .panel {
+        background-color: coral;
+        text-align:right;
+    }
+}
+*/
+
+/* Cambia desde el tamaño md hacia arriba (md,lg,xl,xxl)  */
+/*
+@media (min-width:768px) {
+    .panel {
+        background-color: coral;
+        text-align:right;
+    }
+}
+    */
+
+    /* Cambia en los tamaño xs y sm (hasta 768px) y por encima de xl (1200px)  */
+@media (max-width:768px) or (min-width:1200px)  {
+        .panel {
+            background-color: coral;
+            text-align:right;
+        }
+    }
+   
